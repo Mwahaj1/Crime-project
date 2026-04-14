@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Manage Users</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/adminManage.css">
+    <link rel="stylesheet" href="./Css/adminManage_media.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="main-nav">
+        <div class="nav-brand">
+            <i class="ri-shield-user-fill"></i>
+            <span>Admin Console</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="./adminHome.html">Dashboard</a></li>
+            <li><a href="./view.html">Records</a></li>
+            <li><a href="./home.html" class="logout-link">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="page-header">
+            <div class="header-text">
+                <h1>User Management</h1>
+                <p>Monitor and manage system access levels</p>
+            </div>
+            <button class="add-user-btn" onclick="window.location.href='./adminaddUser.html'">
+                <i class="ri-user-add-line"></i> Add New User
+            </button>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>User ID</th>
+                        <th>Full Name</th>
+                        <th>Email Address</th>
+                        <th>System Role</th>
+                        <th class="text-center">Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><span class="user-id">#U001</span></td>
+                        <td class="user-name">Ali Khan</td>
+                        <td>ali@email.com</td>
+                        <td><span class="role-badge police">Police</span></td>
+                        <td class="actions">
+                            <button class="edit-btn" onclick="window.location.href='./admineditUser.html'" title="Edit User">
+                                <i class="ri-pencil-line"></i>
+                            </button>
+                            <button class="delete-btn" onclick="window.location.href='./admindeleteUser.html'" title="Delete User">
+                                <i class="ri-delete-bin-line"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><span class="user-id">#U002</span></td>
+                        <td class="user-name">Sara Ahmed</td>
+                        <td>sara@email.com</td>
+                        <td><span class="role-badge citizen">Citizen</span></td>
+                        <td class="actions">
+                            <button class="edit-btn" onclick="window.location.href='./admineditUser.html'">
+                                <i class="ri-pencil-line"></i>
+                            </button>
+                            <button class="delete-btn" onclick="window.location.href='./admindeleteUser.html'">
+                                <i class="ri-delete-bin-line"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><span class="user-id">#U003</span></td>
+                        <td class="user-name">Admin User</td>
+                        <td>admin@email.com</td>
+                        <td><span class="role-badge admin">Administrator</span></td>
+                        <td class="actions">
+                            <button class="edit-btn" onclick="window.location.href='./admineditUser.html'">
+                                <i class="ri-pencil-line"></i>
+                            </button>
+                            <button class="delete-btn" onclick="window.location.href='./admindeleteUser.html'">
+                                <i class="ri-delete-bin-line"></i>
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Edit Case Record</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/policemanageEdit.css">
+</head>
+<body>
+
+    <nav class="admin-nav">
+        <div class="nav-brand">
+            <i class="ri-shield-star-fill"></i>
+            <span>Police Portal</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="policeHome.html">Dashboard</a></li>
+            <li><a href="policeManage.html">Back to Records</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-wrapper">
+        <div class="edit-container">
+            <header class="form-header">
+                <div class="header-text">
+                    <h1>Update Case #CR-102</h1>
+                    <p>Modify case status or remove record from database</p>
+                </div>
+                <div class="case-badge pending">Pending</div>
+            </header>
+
+            <form action="policemanageEdit.html" method="POST" class="edit-form">
+                <input type="hidden" name="case_id" value="102">
+
+                <div class="info-grid">
+                    <div class="info-group">
+                        <label>Reporter Name</label>
+                        <input type="text" value="Ali Khan" disabled>
+                    </div>
+                    <div class="info-group">
+                        <label>Crime Type</label>
+                        <input type="text" value="Theft" disabled>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="status">Update Case Status</label>
+                    <select name="status" id="status" class="status-select">
+                        <option value="Pending" selected>Pending Review</option>
+                        <option value="Under Investigation">Under Investigation</option>
+                        <option value="Resolved">Mark as Resolved</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Officer's Internal Notes</label>
+                    <textarea name="notes" id="notes" placeholder="Enter case updates or investigation findings..."></textarea>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" name="update_case" class="btn-save">
+                        <i class="ri-save-line"></i> Save Changes
+                    </button>
+                    
+                    <button type="submit" name="delete_case" class="btn-delete" onclick="return confirm('WARNING: Are you sure you want to permanently delete this crime record?')">
+                        <i class="ri-delete-bin-7-line"></i> Delete Record
+                    </button>
+                </div>
+            </form>
+            
+            <div class="cancel-link">
+                <a href="policeManage.html">Discard changes and go back</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

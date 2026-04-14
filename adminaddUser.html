@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Add New User</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/adminaddUser.css">
+   
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="admin-nav">
+        <div class="nav-brand">
+            <i class="ri-shield-user-fill"></i>
+            <span>Admin Control</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="./adminHome.html">Dashboard</a></li>
+            <li><a href="./adminManage.html">Manage Users</a></li>
+            <li><a href="./home.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Form Container -->
+    <div class="main-wrapper">
+        <div class="form-card">
+            <div class="form-header">
+                <i class="ri-user-add-fill"></i>
+                <h2>Register New User</h2>
+                <p>Provide credentials for the new account</p>
+            </div>
+
+            <form id="addUserForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <div class="input-wrapper">
+                        <i class="ri-user-line"></i>
+                        <input type="text" id="fullName" placeholder="e.g. John Doe" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-wrapper">
+                        <i class="ri-mail-line"></i>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Initial Password</label>
+                    <div class="input-wrapper">
+                        <i class="ri-lock-line"></i>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Assign System Role</label>
+                    <div class="input-wrapper">
+                        <i class="ri-shield-star-line"></i>
+                        <select id="role" required>
+                            <option value="" disabled selected>Choose a role...</option>
+                            <option value="admin">System Administrator</option>
+                            <option value="police">Police Personnel</option>
+                            <option value="citizen">Standard Citizen</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Create Account</span>
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+            </form>
+
+            <a href="./adminManage.html" class="back-link">
+                <i class="ri-arrow-left-s-line"></i> Back to User List
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

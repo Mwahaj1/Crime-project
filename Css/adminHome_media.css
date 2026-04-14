@@ -1,0 +1,45 @@
+/* Tablet Adjustments */
+@media (max-width: 1024px) {
+    .sidebar { width: 200px; }
+    .stats-grid { gap: 15px; }
+    .stat-card .count { font-size: 22px; }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    body { flex-direction: column; }
+    
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        position: relative;
+    }
+
+    .nav-menu {
+        display: flex;
+        overflow-x: auto;
+        gap: 10px;
+        padding-bottom: 5px;
+    }
+
+    .nav-menu li a {
+        white-space: nowrap;
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .top-bar h1 {
+        font-size: 20px;
+    }
+}
+
+/* Small Screens */
+@media (max-width: 480px) {
+    .main-content { padding: 15px; }
+    .admin-profile span { display: none; }
+}

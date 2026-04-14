@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Report Crime</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/report.css">
+    <link rel="stylesheet" href="./Css/report_media.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Back Navigation -->
+        <a href="home.html" class="back-btn">
+            <i class="ri-arrow-left-line"></i> Back to Home
+        </a>
+
+        <h1>Report Your Crime Here!</h1>
+        <p class="subtitle">Please fill out this form with accurate information to help our investigation.</p>
+
+        <!-- Form with POST method for security -->
+        <form action="report.html" method="POST" enctype="multipart/form-data">
+
+            <div class="row">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="full_name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Contact Number</label>
+                    <input type="number" name="contact" placeholder="Enter your contact number" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email">
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label>Crime Type</label>
+                    <select name="crime_type" required>
+                        <option value="">Select Crime Type</option>
+                        <option value="Theft">Theft</option>
+                        <option value="Robbery">Robbery</option>
+                        <option value="Assault">Assault</option>
+                        <option value="Cyber Crime">Cyber Crime</option>
+                        <option value="Fraud">Fraud</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Date of Incident</label>
+                    <input type="date" name="incident_date" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Location of Incident</label>
+                <input type="text" name="location" placeholder="Enter location" required>
+            </div>
+
+            <div class="form-group">
+                <label>Detailed Description</label>
+                <textarea name="description" placeholder="Describe the incident in detail..." required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Upload Evidence (Optional)</label>
+                <div class="file-upload-wrapper">
+                    <input type="file" name="evidence" id="file-upload">
+                </div>
+            </div>
+
+            <button type="submit" class="btn">
+                <i class="ri-send-plane-fill"></i> Submit Report
+            </button>
+
+        </form>
+    </div>
+
+</body>
+</html>

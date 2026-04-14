@@ -1,0 +1,27 @@
+@media (max-width: 992px) {
+    .container { margin: 20px auto; }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .add-user-btn { width: 100%; justify-content: center; }
+
+    .table-container {
+        overflow-x: auto; /* Horizontal scroll for small phones */
+    }
+
+    th, td {
+        padding: 12px;
+        min-width: 120px; /* Prevents columns from squishing too much */
+    }
+}
+
+@media (max-width: 480px) {
+    .main-nav { padding: 15px 20px; }
+    .nav-links { display: none; } /* Hide links for a cleaner mobile menu if needed */
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Admin Access</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/adminLogin.css">
+    <link rel="stylesheet" href="./Css/adminLogin_media.css">
+</head>
+<body>
+
+    <div class="admin-wrapper">
+        <div class="login-card">
+            <div class="brand-icon">
+                <i class="ri-admin-fill"></i>
+            </div>
+            
+            <h2>Admin Control</h2>
+            <p class="tagline">System Management Portal</p>
+
+            <form id="adminForm">
+                <div class="input-field">
+                    <i class="ri-user-settings-line"></i>
+                    <input type="text" id="username" placeholder="Username" required>
+                </div>
+
+                <div class="input-field">
+                    <i class="ri-lock-password-line"></i>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+
+                <button type="submit" class="admin-btn">Enter Dashboard</button>
+            </form>
+
+            <p id="error" class="error-text"></p>
+            
+            <div class="card-footer">
+                <a href="home.html"><i class="ri-home-4-line"></i> Exit to Home</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+/* Tablet View */
+@media (max-width: 768px) {
+    .container {
+        padding: 35px 25px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Stack rows on mobile */
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    body {
+        padding: 0; /* Full screen on tiny phones */
+    }
+
+    .container {
+        border-radius: 0;
+        min-height: 100vh;
+    }
+
+    .btn {
+        font-size: 16px;
+    }
+}

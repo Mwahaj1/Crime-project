@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Police Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/policeLogin.css">
+    <link rel="stylesheet" href="./Css/policeLogin_media.css">
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-container">
+            <div class="login-header">
+                <i class="ri-shield-user-line"></i>
+                <h2>Police Portal</h2>
+                <p>Authorized Personnel Only</p>
+            </div>
+
+            <form id="loginForm" >
+                <div class="input-group">
+                    <label for="policeId">Badge / Police ID</label>
+                    <input type="text" id="policeId" placeholder="Enter Police ID" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="policePass">Password</label>
+                    <input type="password" id="policePass" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="login-btn">Secure Login</button>
+                
+                <div class="form-footer">
+                
+                    <a href="home.html">Return to Public Site</a>
+                </div>
+            </form>
+
+            <p id="error" class="error-msg"></p>
+        </div>
+    </div>
+
+    
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Confirm Deletion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/admindeleteUser.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="admin-nav">
+        <div class="nav-brand">
+            <i class="ri-shield-user-fill"></i>
+            <span>Admin Control</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="./adminHome.html">Dashboard</a></li>
+            <li><a href="./adminManage.html">Manage Users</a></li>
+            <li><a href="./home.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Deletion Content -->
+    <div class="main-wrapper">
+        <div class="delete-card">
+            <div class="warning-header">
+                <div class="alert-icon">
+                    <i class="ri-error-warning-fill"></i>
+                </div>
+                <h2>Confirm Deletion</h2>
+                <p>This action is <strong>permanent</strong> and cannot be undone.</p>
+            </div>
+
+            <div class="user-summary">
+                <span class="label">Target Account</span>
+                <div class="profile-preview">
+                    <div class="avatar">AK</div>
+                    <div class="details">
+                        <h3>Ali Khan</h3>
+                        <p>ali@email.com</p>
+                    </div>
+                </div>
+                <div class="meta-info">
+                    <span><strong>Role:</strong> Police</span>
+                    <span><strong>ID:</strong> #U001</span>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="confirm-delete-btn">
+                    <i class="ri-delete-bin-line"></i> Confirm Delete
+                </button>
+                <a href="./adminManage.html" class="cancel-link">Nevermind, keep user</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

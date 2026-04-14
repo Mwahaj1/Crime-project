@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Police | Manage Records</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/policeManage.css">
+</head>
+<body>
+
+    <nav class="police-nav">
+        <div class="nav-brand">
+            <i class="ri-shield-user-fill"></i>
+            <span>Police Portal</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="policeHome.html">Dashboard</a></li>
+            <li><a href="policeManage.html" class="active">Manage Records</a></li>
+            <li><a href="logout.html" class="logout-btn">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-wrapper">
+        <header class="page-header">
+            <div class="title-section">
+                <h1>Crime Records Management</h1>
+                <p>Viewing all submitted incident reports</p>
+            </div>
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i class="ri-search-line"></i>
+                    <input type="text" placeholder="Search by Case ID or Name...">
+                </div>
+            </div>
+        </header>
+
+        <div class="table-card">
+            <table class="manage-table">
+                <thead>
+                    <tr>
+                        <th>Case ID</th>
+                        <th>Reporter</th>
+                        <th>Crime Type</th>
+                        <th>Date Filed</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>#CR-102</strong></td>
+                        <td>
+                            <div class="reporter-cell">
+                                <span class="name">Ali Khan</span>
+                                <span class="sub">ali@email.com</span>
+                            </div>
+                        </td>
+                        <td>Theft</td>
+                        <td>Feb 20, 2026</td>
+                        <td>Gulshan-e-Iqbal</td>
+                        <td><span class="badge pending">Pending</span></td>
+                        <td>
+                            <div class="action-btns">
+                                <a href="policemanageEdit.html" class="btn-icon edit" title="Update Status"><i class="ri-edit-line"></i></a>
+                            </div>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td><strong>#CR-101</strong></td>
+                        <td>
+                            <div class="reporter-cell">
+                                <span class="name">Sara Ahmed</span>
+                                <span class="sub">sara@email.com</span>
+                            </div>
+                        </td>
+                        <td>Cyber Crime</td>
+                        <td>Feb 18, 2026</td>
+                        <td>Defense Ph 6</td>
+                        <td><span class="badge investigation">Investigation</span></td>
+                        <td>
+                            <div class="action-btns">
+                                <a href="policemanageEdit.html" class="btn-icon edit" title="Update Status"><i class="ri-edit-line"></i></a>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

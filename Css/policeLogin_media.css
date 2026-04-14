@@ -1,0 +1,39 @@
+/* Tablet View */
+@media (max-width: 768px) {
+    .login-container {
+        padding: 40px 30px;
+        max-width: 380px;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    body {
+        background: #1e2a38; /* Solid color for mobile performance */
+    }
+
+    .login-wrapper {
+        padding: 0;
+        height: 100%;
+    }
+
+    .login-container {
+        height: 100vh;
+        max-width: 100%;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        box-shadow: none;
+    }
+
+    .login-header h2 {
+        font-size: 22px;
+    }
+
+    .form-footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+}

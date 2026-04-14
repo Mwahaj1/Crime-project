@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMS | Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Css/adminHome.css">
+    <link rel="stylesheet" href="./Css/adminHome_media.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <i class="ri-shield-keyhole-fill"></i>
+            <span>CRMS Admin</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="adminHome.html" class="active"><i class="ri-dashboard-line"></i> Dashboard</a></li>
+            <li><a href="view.html"><i class="ri-file-list-3-line"></i> View Reports</a></li>
+            <li><a href="report.html"><i class="ri-add-box-line"></i> Add Report</a></li>
+            <li><a href="adminManage.html"><i class="ri-settings-4-line"></i> Manage System</a></li>
+            <li class="logout"><a href="home.html"><i class="ri-logout-box-r-line"></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h1>Dashboard Overview</h1>
+            <div class="admin-profile">
+                <span>Welcome, SuperAdmin</span>
+                <i class="ri-user-3-fill"></i>
+            </div>
+        </header>
+
+        <!-- Stats Cards -->
+        <section class="stats-grid">
+            <div class="stat-card total">
+                <div class="stat-info">
+                    <h3>Total Reports</h3>
+                    <p class="count">120</p>
+                </div>
+                <i class="ri-folders-line"></i>
+            </div>
+
+            <div class="stat-card pending">
+                <div class="stat-info">
+                    <h3>Pending</h3>
+                    <p class="count">35</p>
+                </div>
+                <i class="ri-time-line"></i>
+            </div>
+
+            <div class="stat-card resolved">
+                <div class="stat-info">
+                    <h3>Resolved</h3>
+                    <p class="count">85</p>
+                </div>
+                <i class="ri-checkbox-circle-line"></i>
+            </div>
+        </section>
+
+        <!-- Recent Activity Table -->
+        <section class="table-section">
+            <div class="table-header">
+                <h2>Recent Crime Reports</h2>
+                <button class="view-all-btn">View All</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Serial #</th>
+                            <th>Crime Type</th>
+                            <th>Location</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#001</td>
+                            <td>Theft</td>
+                            <td>Karachi</td>
+                            <td><span class="badge pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>#002</td>
+                            <td>Robbery</td>
+                            <td>Lahore</td>
+                            <td><span class="badge resolved">Resolved</span></td>
+                        </tr>
+                        <tr>
+                            <td>#003</td>
+                            <td>Harassment</td>
+                            <td>Islamabad</td>
+                            <td><span class="badge pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

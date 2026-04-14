@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Police Dashboard | CRMS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./Css/policeHome.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <h2>Police Dashboard</h2>
+            </div>
+            <div class="nav-links">
+                <a href="./policeManage.html"><i class="fas fa-list"></i> Manage Records</a>
+                <a href="./logout.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="welcome-header">
+            <h1>Welcome, Officer 👮‍♂️</h1>
+            <p>Crime Record Management System | Station Overview</p>
+        </header>
+
+        <div class="cards">
+            <div class="card">
+                <i class="fas fa-file-alt icon-blue"></i>
+                <div>
+                    <h2>120</h2>
+                    <p>Total Reports</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-exclamation-circle icon-yellow"></i>
+                <div>
+                    <h2>45</h2>
+                    <p>Pending Cases</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-check-circle icon-green"></i>
+                <div>
+                    <h2>75</h2>
+                    <p>Resolved Cases</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-primary" onclick="window.location.href='./view.html'">
+                <i class="fas fa-eye"></i> View All Reports
+            </button>
+            <button class="btn btn-success" onclick="window.location.href='./report.html'">
+                <i class="fas fa-plus"></i> Add New Report
+            </button>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Serial #</th>
+                        <th>Name</th>
+                        <th>Crime Type</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td><strong>Ali Khan</strong></td>
+                        <td>Theft</td>
+                        <td>2026-02-20</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td><strong>Sara Ahmed</strong></td>
+                        <td>Cyber Crime</td>
+                        <td>2026-02-18</td>
+                        <td><span class="status resolved">Resolved</span></td>
+                    </tr>
+                    <tr>
+                        <td>003</td>
+                        <td><strong>Usman Tariq</strong></td>
+                        <td>Fraud</td>
+                        <td>2026-02-15</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Crime Record Management System | Internal Use Only</p>
+    </footer>
+
+</body>
+</html>
